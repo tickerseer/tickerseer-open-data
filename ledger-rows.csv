@@ -80,6 +80,15 @@ week,week_label,ticker,engine,direction,structure,strikes,strikes_kind,tier,entr
 2026-10-19,"Week of Oct 19, 2026",NEM,SeerForecast,Bullish,Bull Put Spread,$107 / $105,listed,3,2026-10-22,2026-10-23,Win,484.47,false,false
 2026-10-26,"Week of Oct 26, 2026",CAT,SeerForecast,Bullish,Bull Put Spread,$654.17 / $649.18,modeled,3,2026-10-28,2026-10-30,Loss,-2000.0,false,false
 2026-10-26,"Week of Oct 26, 2026",SNDK,SeerForecast,Bullish,Bull Put Spread,"$1,210 / $1,200",listed,3,2026-10-29,2026-10-30,Loss,-2000.0,false,false
+2026-11-02,"Week of Nov 2, 2026",AAPL,SeerForecast,Bearish,Bear Call Spread,$353.54 / $355.91,modeled,1,2026-11-02,2026-11-06,Win,935.83,false,false
+2026-11-09,"Week of Nov 9, 2026",ONON,SeerForecast,Bullish,Bull Put Spread,$32.65 / $31.64,modeled,3,2026-11-09,2026-11-13,Win,103.41,false,false
+2026-11-09,"Week of Nov 9, 2026",SE,SeerForecast,Bullish,Bull Put Spread,$65.88 / $64.86,modeled,3,2026-11-09,2026-11-13,Win,102.25,false,false
+2026-11-16,"Week of Nov 16, 2026",VIK,SeerForecast,Bullish,Bull Put Spread,$80 / $75,listed,3,2026-11-16,2026-11-20,Win,136.15,false,false
+2026-11-16,"Week of Nov 16, 2026",WMT,SeerForecast,Bearish,Bear Call Spread,$134 / $135,listed,3,2026-11-18,2026-11-20,Win,143.37,false,false
+2026-11-16,"Week of Nov 16, 2026",WSM,SeerForecast,Bearish,Bear Call Spread,$272.72 / $277.76,modeled,3,2026-11-16,2026-11-20,Win,132.08,false,false
+2026-11-23,"Week of Nov 23, 2026",DE,SeerForecast,Bearish,Bear Call Spread,$664.70 / $670.23,modeled,3,2026-11-24,2026-11-27,Win,164.06,false,false
+2026-11-23,"Week of Nov 23, 2026",HPQ,SeerForecast,Bullish,Bull Put Spread,$25.50 / $24.50,listed,3,2026-11-24,2026-11-27,Win,113.95,false,false
+2026-11-23,"Week of Nov 23, 2026",SYM,SeerForecast,Bullish,Bull Put Spread,$29.23 / $28.12,modeled,3,2026-11-23,2026-11-27,Win,109.38,false,false
 2026-05-11,"Week of May 11, 2026",AMAT,SeerForecast,Bearish,Bear Call Spread,$457.38 / $480.25,modeled,1,2026-05-13,2026-05-15,Win,291.74,false,true
 2026-05-11,"Week of May 11, 2026",ATRO,SeerForecast,Bearish,Bear Call Spread,$66.52 / $70.84,modeled,,2026-05-12,2026-05-15,Win,77.8,false,true
 2026-05-11,"Week of May 11, 2026",BABA,SeerForecast,Bullish,Bull Call Spread,$156.04 / $144.48,modeled,2,2026-05-13,2026-05-15,Loss,-700.0,false,true

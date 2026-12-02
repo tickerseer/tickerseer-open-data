@@ -1,0 +1,62 @@
+month,table,rank,sub_industry,median_peg,fwd_growth_pct,above_normal_pe_pct,universe
+2026-12,cheapest,1,Financial conglomerates,0.4,18.3,,us
+2026-12,cheapest,2,Airlines,0.42,45.7,,us
+2026-12,cheapest,3,Fertilizers & crop chemicals,0.46,70.4,,us
+2026-12,cheapest,4,Ad agencies & marketing,0.62,23.8,,us
+2026-12,cheapest,5,"Computers, storage & devices",0.67,17.0,,us
+2026-12,cheapest,6,Power generation equipment,0.67,57.2,,us
+2026-12,cheapest,7,Cable & satellite TV,0.69,11.6,,us
+2026-12,cheapest,8,Consumer lending & cards,0.7,14.8,,us
+2026-12,cheapest,9,Tech wholesalers,0.71,11.3,,us
+2026-12,cheapest,10,Networking gear,0.74,31.1,,us
+2026-12,quadrant,1,Financial conglomerates,0.4,18.3,,us
+2026-12,quadrant,2,Airlines,0.42,45.7,,us
+2026-12,quadrant,3,Fertilizers & crop chemicals,0.46,70.4,,us
+2026-12,quadrant,4,Ad agencies & marketing,0.62,23.8,,us
+2026-12,quadrant,5,"Computers, storage & devices",0.67,17.0,,us
+2026-12,quadrant,6,Power generation equipment,0.67,57.2,,us
+2026-12,quadrant,7,Consumer lending & cards,0.7,14.8,,us
+2026-12,quadrant,8,Networking gear,0.74,31.1,,us
+2026-12,quadrant,9,Car parts,0.76,14.6,,us
+2026-12,quadrant,10,Oilfield services,0.76,27.2,,us
+2026-12,quadrant,11,Chipmaking equipment,0.8,30.6,,us
+2026-12,quadrant,12,Engineering & construction firms,0.82,24.8,,us
+2026-12,quadrant,13,Power producers & energy traders,0.84,18.5,,us
+2026-12,quadrant,14,Consumer services,0.86,15.6,,us
+2026-12,quadrant,15,Ride-hailing & transit,0.91,36.2,,us
+2026-12,quadrant,16,Coal & uranium,0.91,17.9,,us
+2026-12,quadrant,17,Electronic parts,0.92,29.4,,us
+2026-12,quadrant,18,Contract electronics makers,0.94,21.5,,us
+2026-12,quadrant,19,Search & social media,0.94,17.8,,us
+2026-12,quadrant,20,Chipmakers,0.95,35.5,,us
+2026-12,quadrant,21,Mining groups,0.97,29.4,,us
+2026-12,quadrant,22,Heavy machinery & trucks,0.98,16.9,,us
+2026-12,quadrant,23,Schools & learning,0.98,16.0,,us
+2026-12,quadrant,24,Payments,1.01,16.5,,us
+2026-12,quadrant,25,Gold mining,1.01,14.0,,us
+2026-12,quadrant,26,Drugmakers,1.03,25.1,,us
+2026-12,quadrant,27,Real estate brokers & services,1.03,14.8,,us
+2026-12,quadrant,28,Healthcare software,1.04,13.5,,us
+2026-12,quadrant,29,Toys & recreation gear,1.08,14.9,,us
+2026-12,quadrant,30,Biotech,1.11,29.2,,us
+2026-12,quadrant,31,Health insurers,1.16,16.2,,us
+2026-12,quadrant,32,Mortgage lenders,1.16,25.5,,us
+2026-12,quadrant,33,Fashion & luxury brands,1.17,16.0,,us
+2026-12,quadrant,34,Carmakers,1.19,15.4,,us
+2026-12,quadrant,35,Packaging makers,1.21,15.3,,us
+2026-12,quadrant,36,Car dealers & parts stores,1.23,13.8,,us
+2026-12,quadrant,37,Food wholesalers,1.25,19.3,,us
+2026-12,quadrant,38,Brokers & investment banks,1.25,13.5,,us
+2026-12,quadrant,39,Clothing stores,1.29,15.5,,us
+2026-12,quadrant,40,Trucking & freight,1.35,23.1,,us
+2026-12,quadrant,41,Furniture stores,1.37,28.7,,us
+2026-12,richest_vs_history,1,Bulk chemicals,,,49.4,us
+2026-12,richest_vs_history,2,Drug & medical wholesalers,,,45.1,us
+2026-12,richest_vs_history,3,Homebuilders,,,32.0,us
+2026-12,richest_vs_history,4,Trucking & freight,,,28.7,us
+2026-12,richest_vs_history,5,Business support services,,,27.9,us
+2026-12,richest_vs_history,6,Aircraft & defense,,,27.6,us
+2026-12,richest_vs_history,7,Hospitals & clinics,,,27.4,us
+2026-12,richest_vs_history,8,Financial conglomerates,,,23.8,us
+2026-12,richest_vs_history,9,Packaging makers,,,20.2,us
+2026-12,richest_vs_history,10,Warehouse clubs & discount stores,,,19.9,us

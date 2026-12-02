@@ -1,0 +1,8 @@
+as_of,group,name,wins,losses,total,win_rate_pct
+2026-11-30,by_structure,Bear Call Spread,28,3,31,90.3
+2026-11-30,by_structure,Bear Put Spread,0,2,2,0.0
+2026-11-30,by_structure,Bull Call Spread,11,19,30,36.7
+2026-11-30,by_structure,Bull Put Spread,81,19,100,81.0
+2026-11-30,by_structure,Long Call,0,2,2,0.0
+2026-11-30,by_direction,Bearish,28,5,33,84.8
+2026-11-30,by_direction,Bullish,92,40,132,69.7

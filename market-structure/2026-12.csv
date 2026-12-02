@@ -1,0 +1,13 @@
+month,key,value,universe
+2026-12,rows_total,1561,us
+2026-12,rows_paired,1183,us
+2026-12,rows_with_usable_cap,1180,us
+2026-12,share_winsorised,0.066,us
+2026-12,median_overvaluation_pct,-10.1,us
+2026-12,mean_overvaluation_pct,-4.7,us
+2026-12,share_above_20pct_over_norm,0.24,us
+2026-12,cap_weighted_overvaluation_pct,10.2,us
+2026-12,top50_cap_weighted_overvaluation_pct,21.5,us
+2026-12,median_expected_annual_ror,10.1,us
+2026-12,share_in_sell_zone,0.127,us
+2026-12,median_peg_positive_growth,1.43,us
